@@ -74,7 +74,7 @@ importers:
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react-swc':
         specifier: ^4.3.3
-        version: 4.3.3(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.3.3(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
       '@vitest/ui':
         specifier: ^4.0.15
         version: 4.0.15(vitest@4.0.15)
@@ -130,14 +130,14 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
       vite:
-        specifier: ^8.4.2
-        version: 8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
+        specifier: ^8.4.3
+        version: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
       vite-plugin-environment:
         specifier: ^1.1.4
-        version: 1.1.4(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.1.4(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
       vite-plugin-svgr:
         specifier: ^5.2.0
-        version: 5.2.0(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.2.0(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))
       vitest:
         specifier: ^4.0.15
         version: 4.0.15(@types/node@26.6.12)(@vitest/ui@4.0.15)(jiti@2.7.0)(jsdom@31.3.0)(lightningcss@1.33.0)(msw@2.15.0(@types/node@26.6.12)(typescript@6.0.3))(yaml@2.9.1)
@@ -811,8 +811,8 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   '@rollup/pluginutils@5.3.0':
     resolution: {integrity: sha512-5EdhGZtnu3V88ces7s53hhfK5KSASnJZv8Lulpc04cWO3REESroJXg73DFsOmgbU2BhwV0E20bu2IDZb3VKW4Q==}
@@ -3388,8 +3388,8 @@ packages:
       yaml:
         optional: true
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -4115,7 +4115,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@rolldown/pluginutils@1.1.1': {}
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@rollup/pluginutils@5.3.0(rollup@4.59.0)':
     dependencies:
@@ -4660,11 +4660,11 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.12.2':
     optional: true
 
-  '@vitejs/plugin-react-swc@4.3.3(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitejs/plugin-react-swc@4.3.3(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
       '@swc/core': 1.15.47
-      vite: 8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -6326,7 +6326,7 @@ snapshots:
   rolldown@1.4.0:
     dependencies:
       '@oxc-project/types': 0.161.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.4.0
       '@rolldown/binding-android-arm64': 1.4.0
@@ -6773,16 +6773,16 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite-plugin-environment@1.1.4(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)):
+  vite-plugin-environment@1.1.4(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
-      vite: 8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
 
-  vite-plugin-svgr@5.2.0(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)):
+  vite-plugin-svgr@5.2.0(rollup@4.59.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.59.0)
       '@svgr/core': 8.1.0(typescript@6.0.3)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(typescript@6.0.3))
-      vite: 8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - rollup
       - supports-color
@@ -6803,7 +6803,7 @@ snapshots:
       lightningcss: 1.33.0
       yaml: 2.9.1
 
-  vite@8.4.2(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.4.3(@types/node@26.6.12)(esbuild@0.27.3)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
